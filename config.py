@@ -1,0 +1,2 @@
+SWIPE_THRESHOLD = 0.15
+COOLDOWN = 0.5  # more stable
